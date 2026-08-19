@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI 부트캠프 복습 퀴즈</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="quiz-shell">
+    <header class="quiz-header">
+      <div>
+        <p class="eyebrow">AI 부트캠프 복습</p>
+        <h1>10문제 퀴즈</h1>
+        <p class="subtitle">파이썬, 데이터 분석, 머신러닝, 딥러닝, 생성형 AI를 골고루 묻는 복습형 문제입니다.</p>
+      </div>
+      <div class="status-chip">더블클릭으로 실행</div>
+    </header>
+
+    <section class="quiz-card">
+      <div class="question-header">
+        <span id="question-counter">1 / 10</span>
+        <h2 id="question-text">문제를 불러오는 중...</h2>
+      </div>
+
+      <div id="choices" class="choices"></div>
+
+      <div class="answer-feedback hidden" id="feedback-panel">
+        <p id="feedback-text"></p>
+        <p id="explanation-text" class="explanation"></p>
+      </div>
+
+      <div class="actions">
+        <button id="next-button" class="primary" disabled>다음 문제</button>
+        <button id="retry-button" class="secondary hidden">다시 풀기</button>
+      </div>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
